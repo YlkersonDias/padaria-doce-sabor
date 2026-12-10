@@ -25,5 +25,3 @@ dist-ssr
 # Configuração local do Claude Code
 .claude
 
-# Pasta interna do Bolt: quebra a importação do repositório no Bolt
-.bolt
